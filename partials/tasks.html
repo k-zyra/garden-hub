@@ -1,0 +1,26 @@
+<section id="tasksView" class="view">
+  <div class="welcome-row">
+    <div>
+      <p class="eyebrow">Organizuj pracę</p>
+      <h1>Moja lista zadań</h1>
+    </div>
+    <button class="primary-button" id="taskViewAdd">
+      <span>+</span> Dodaj zadanie
+    </button>
+  </div>
+
+  <article class="panel full-panel">
+    <form id="taskForm" class="inline-form">
+      <input id="taskInput" type="text" placeholder="Co masz do zrobienia?" required>
+      <input id="taskDate" type="date">
+      <button type="submit" class="primary-button">Dodaj</button>
+    </form>
+
+    <div class="filter-row">
+      <button class="filter active" data-filter="all">Wszystkie</button>
+      <button class="filter" data-filter="active">Do wykonania</button>
+      <button class="filter" data-filter="done">Zrobione</button>
+    </div>
+    <div id="taskList" class="task-list"></div>
+  </article>
+</section>

@@ -15,14 +15,19 @@
   <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body>
-  <div id="sidebarSlot"></div>
+  <div id="sidebarSlot" data-partial="sidebar"></div>
 
   <main class="main">
-    <div id="headerSlot"></div>
-    <div id="viewsSlot"></div>
+    <div id="headerSlot" data-partial="header"></div>
+    <div class="content">
+      <div id="todaySlot" data-partial="today"></div>
+      <div id="tasksSlot" data-partial="tasks"></div>
+      <div id="calendarSlot" data-partial="calendar"></div>
+      <div id="gallerySlot" data-partial="gallery"></div>
+    </div>
   </main>
 
-  <div id="modalsSlot"></div>
+  <div id="modalsSlot" data-partial="modals"></div>
 
   <script src="js/partials.js"></script>
 </body>

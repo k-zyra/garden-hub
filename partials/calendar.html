@@ -1,0 +1,29 @@
+<section id="calendarView" class="view">
+  <div class="welcome-row">
+    <div>
+      <p class="eyebrow">Plan sezonu</p>
+      <h1>Kalendarz wysiewów</h1>
+    </div>
+    <button class="primary-button" id="eventAddButton">
+      <span>+</span> Dodaj wysiew
+    </button>
+  </div>
+
+  <article class="panel calendar-panel">
+    <div class="calendar-toolbar">
+      <button class="icon-button" id="prevMonth" aria-label="Poprzedni miesiąc">‹</button>
+      <h2 id="calendarTitle"></h2>
+      <button class="icon-button" id="nextMonth" aria-label="Następny miesiąc">›</button>
+    </div>
+    <div class="weekday-row">
+      <span>Pn</span>
+      <span>Wt</span>
+      <span>Śr</span>
+      <span>Cz</span>
+      <span>Pt</span>
+      <span>Sb</span>
+      <span>Nd</span>
+    </div>
+    <div id="calendarGrid" class="calendar-grid"></div>
+  </article>
+</section>

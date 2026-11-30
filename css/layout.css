@@ -45,13 +45,10 @@
   color: #758078;
   display: flex;
   align-items: center;
-  gap: 13px;
   padding: 0 14px;
   text-align: left;
   font-weight: 600;
 }
-.nav-item svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.nav-item:first-child svg { fill: currentColor; stroke: none; }
 .nav-item.active { background: #edf3e8; color: var(--green); box-shadow: inset 3px 0 var(--green-soft); }
 .nav-item:not(.active):hover { background: #f5f7f1; color: #627a69; }
 
